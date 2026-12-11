@@ -25,6 +25,7 @@ Este repositório reúne meus projetos práticos, estudos e aplicações de ferr
 **O que foi desenvolvido:**
 - Tratamento e organização dos dados.
 - ## Objetivo profissional
+- image_b1bdd4.png
 
 Desenvolver habilidades em Business Intelligence e Análise de Dados, aplicando conhecimentos técnicos para transformar dados em informações úteis para a tomada de decisões.
 - Construção de indicadores.
